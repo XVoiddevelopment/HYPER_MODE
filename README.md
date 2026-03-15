@@ -1,0 +1,2 @@
+# HYPER_MODE
+Dewasa
